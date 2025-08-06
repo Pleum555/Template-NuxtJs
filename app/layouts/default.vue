@@ -15,14 +15,6 @@
           <span class="menu-title-bar">Nuxt</span>
         </div>
       </v-card>
-      <v-spacer></v-spacer>
-      <v-card class="mx-5 px-5">
-        <div>
-          <v-btn icon @click="toggleDark" :title="`Toggle ${isDark ? 'Light' : 'Dark'} Mode`">
-            <v-icon>{{ isDark ? 'mdi-weather-night' : 'mdi-white-balance-sunny' }}</v-icon>
-          </v-btn>
-        </div>
-      </v-card>
     </v-app-bar>
     <!-- Navigation Drawer -->
     <v-navigation-drawer app v-model="drawer" permanent>
@@ -41,16 +33,10 @@
 </template>
 
 <script setup>
-const drawer = ref(true) // toggle drawer open/close
-const { isDark, toggleDark } = useDarkMode()
+const drawer = ref(true)
 </script>
 
 <style>
-html.dark {
-  background: #222;
-  color: #fff;
-}
-
 .app-bar-main {
   border-bottom-width: 1px !important;
   border-bottom-color: #D8D8D8 !important;
