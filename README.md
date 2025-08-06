@@ -26,9 +26,9 @@ project-root/
 │
 ├── app/                      # Custom app directory (Nuxt reads from here)
 │   ├── assets/               # Static assets (e.g., SCSS, images)
-│   │   ├── fonts
-│   │   ├── images
-│   │   └── styles
+│   │   ├── fonts/
+│   │   ├── images/
+│   │   └── styles/
 │   ├── components/           # Auto-imported Vue components
 │   ├── composables/          # Reusable functions (e.g., useXyz)
 │   ├── layouts/              # Application layouts (e.g., default.vue)
