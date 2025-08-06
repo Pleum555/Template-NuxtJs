@@ -24,23 +24,33 @@ $ bun add @pinia/nuxt
 ```text
 project-root/
 │
-├── app/                      # Custom app directory (Nuxt reads from here)
-│   ├── assets/               # Static assets (e.g., SCSS, images)
+├── app/
+│   ├── assets/
 │   │   ├── fonts/
 │   │   ├── images/
 │   │   └── styles/
-│   ├── components/           # Auto-imported Vue components
-│   ├── composables/          # Reusable functions (e.g., useXyz)
-│   ├── layouts/              # Application layouts (e.g., default.vue)
-│   ├── pages/                # Auto-routed pages
-│   ├── plugins/              # Nuxt plugins (run before app loads)
-│   ├── stores/               # Pinia stores (auto-imported)
-│   └── tests/                # Unit/integration tests for your app
+│   ├── components/
+│   ├── constants/
+│   │   └── province.json
+│   ├── composables/
+│   │   ├── usePdfmake.ts
+│   │   └── myFunctions.ts
+│   ├── layouts/
+│   │   └── default.vue
+│   ├── pages/
+│   │   └── index.vue
+│   ├── plugins/
+│   │   └── vuetify.ts
+│   ├── stores/
+│   └── tests/
 │
-├── public/                   # Static files served directly (e.g., favicon, images)
-├── nuxt.config.ts            # Nuxt configuration file
-├── package.json              # Project metadata and dependencies
-└── README.md                 # Project documentation
+├── public/
+├── nuxt.config.ts
+├── package.json
+├── README.md
+├── tsconfig.json  
+├── Dockerfile  
+└── eslint.config.mjs        
 
 ```
 ### 4. Config
