@@ -18,6 +18,7 @@ $ bun add @mdi/font
 $ bun add sass
 $ bun add sass-loader
 $ bun add @pinia/nuxt
+$ bun add pdfmake
 ```
 ### 3. Project Structure
 
@@ -33,18 +34,18 @@ project-root/
 │   ├── constants/
 │   │   └── province.json
 │   ├── composables/
-│   │   ├── usePdfmake.ts
 │   │   └── myFunctions.ts
 │   ├── layouts/
 │   │   └── default.vue
 │   ├── pages/
 │   │   └── index.vue
 │   ├── plugins/
-│   │   └── vuetify.ts
-│   ├── stores/
-│   └── tests/
+│   │   ├── vuetify.ts
+│   │   └── pdfmake.client.ts
+│   └── stores/
 │
 ├── public/
+├── tests/
 ├── nuxt.config.ts
 ├── package.json
 ├── README.md
