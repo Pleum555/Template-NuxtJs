@@ -23,7 +23,6 @@ export default defineNuxtPlugin((nuxtApp) => {
             surface: '#FFFFFF',
             primary: '#1976D2',
             secondary: '#424242',
-            // ...อื่น ๆ
           },
         },
         dark: {
@@ -33,7 +32,6 @@ export default defineNuxtPlugin((nuxtApp) => {
             surface: '#1E1E1E',
             primary: '#1976D2',
             secondary: '#BDBDBD',
-            // ...อื่น ๆ
           },
         },
       }
@@ -41,5 +39,5 @@ export default defineNuxtPlugin((nuxtApp) => {
   })
 
   nuxtApp.vueApp.use(vuetify)
-  nuxtApp.provide('vuetify', vuetify) // ✅ สำคัญมาก!!
+  nuxtApp.provide('vuetify', vuetify)
 })

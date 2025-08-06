@@ -42,6 +42,53 @@ project-root/
 ```
 ### 4. Config
 
+## plugins/vuetify.ts
+```
+// plugins/vuetify.ts
+import { createVuetify } from 'vuetify'
+import * as components from 'vuetify/components'
+import * as directives from 'vuetify/directives'
+import { th, en } from 'vuetify/locale'
+
+export default defineNuxtPlugin((nuxtApp) => {
+  const vuetify = createVuetify({
+    components,
+    directives,
+    locale: {
+      locale: 'th',
+      fallback: 'th',
+      messages: { th, en }
+    },
+    theme: {
+      defaultTheme: 'light',
+      themes: {
+        light: {
+          dark: false,
+          colors: {
+            background: '#FFFFFF',
+            surface: '#FFFFFF',
+            primary: '#1976D2',
+            secondary: '#424242',
+          },
+        },
+        dark: {
+          dark: true,
+          colors: {
+            background: '#121212',
+            surface: '#1E1E1E',
+            primary: '#1976D2',
+            secondary: '#BDBDBD',
+          },
+        },
+      }
+    }
+  })
+  nuxtApp.vueApp.use(vuetify)
+  nuxtApp.provide('vuetify', vuetify)
+})
+
+```
+
 ## nuxt.config.ts
 ```
 export default defineNuxtConfig({
